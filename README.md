@@ -76,7 +76,7 @@
     <td width="50%">
       <h3 align="center">🌱 PunarNova</h3>
       <p align="center">
-        <a href="https://punarnova.vercel.app/" target="_blank">
+        <a href="https://punarnova.onrender.com/" target="_blank">
           <img src="https://img.shields.io/badge/Live%20Demo-11d452?style=for-the-badge&logo=vercel&logoColor=white" />
         </a>
       </p>

@@ -1,36 +1,36 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f43f5e,100:0d090a&height=200&section=header&text=Hi%2C%20I'm%20Mohan%20Vamsi%20Reddy%20Karri%20%F0%9F%91%8B&fontSize=38&fontColor=fff1f2&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:0b0914&height=200&section=header&text=Hi%2C%20I'm%20Mohan%20Vamsi%20Reddy%20Karri%20%F0%9F%91%8B&fontSize=38&fontColor=f5f3ff&animation=fadeIn" width="100%" alt="Header Banner" />
 
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F43F5E&center=true&vCenter=true&width=600&lines=Full-Stack+Web+%26+Mobile+Developer;Building+Scalable+AI+%26+Web+Applications;Problem+Solver+%26+Tech+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Full-Stack+Web+%26+Mobile+Developer;Building+Scalable+AI+%26+Web+Applications;Problem+Solver+%26+Tech+Enthusiast" alt="Typing SVG" />
   </p>
 
   <p>
     <a href="https://vamsi-reddy-portfolio.vercel.app/#home" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-f43f5e?style=for-the-badge&logo=vercel&logoColor=fff1f2" alt="Portfolio"/>
+      <img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=vercel&logoColor=f5f3ff" alt="Portfolio"/>
     </a>
     <a href="https://github.com/vamsireddy-art" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-1a1113?style=for-the-badge&logo=github&logoColor=f43f5e" alt="GitHub"/>
+      <img src="https://img.shields.io/badge/GitHub-161229?style=for-the-badge&logo=github&logoColor=8b5cf6" alt="GitHub"/>
     </a>
     <a href="https://www.linkedin.com/in/mohan-vamsi-reddy-karri-236b11322/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-1a1113?style=for-the-badge&logo=linkedin&logoColor=f43f5e" alt="LinkedIn"/>
+      <img src="https://img.shields.io/badge/LinkedIn-161229?style=for-the-badge&logo=linkedin&logoColor=8b5cf6" alt="LinkedIn"/>
     </a>
     <a href="https://x.com/vamsi52188" target="_blank">
-      <img src="https://img.shields.io/badge/X%20(Twitter)-1a1113?style=for-the-badge&logo=x&logoColor=f43f5e" alt="Twitter"/>
+      <img src="https://img.shields.io/badge/X%20(Twitter)-161229?style=for-the-badge&logo=x&logoColor=8b5cf6" alt="Twitter"/>
     </a>
     <a href="mailto:mohanvamsireddykarri@gmail.com">
-      <img src="https://img.shields.io/badge/Email-1a1113?style=for-the-badge&logo=gmail&logoColor=f43f5e" alt="Email"/>
+      <img src="https://img.shields.io/badge/Email-161229?style=for-the-badge&logo=gmail&logoColor=8b5cf6" alt="Email"/>
     </a>
     <a href="https://instagram.com/vamsi_reddyK" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-1a1113?style=for-the-badge&logo=instagram&logoColor=f43f5e" alt="Instagram"/>
+      <img src="https://img.shields.io/badge/Instagram-161229?style=for-the-badge&logo=instagram&logoColor=8b5cf6" alt="Instagram"/>
     </a>
     <a href="#connect">
-      <img src="https://img.shields.io/badge/Discord-1a1113?style=for-the-badge&logo=discord&logoColor=f43f5e" alt="Discord"/>
+      <img src="https://img.shields.io/badge/Discord-161229?style=for-the-badge&logo=discord&logoColor=8b5cf6" alt="Discord"/>
     </a>
   </p>
 
   <p>
-    <img src="https://komarev.com/ghpvc/?username=vamsireddy-art&color=f43f5e&style=for-the-badge&label=PROFILE+VIEWS" alt="Visitor Badge" />
+    <img src="https://komarev.com/ghpvc/?username=vamsireddy-art&color=8b5cf6&style=for-the-badge&label=PROFILE+VIEWS" alt="Visitor Badge" />
   </p>
 </div>
 
@@ -45,7 +45,7 @@
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-      <img src="https://img.shields.io/badge/Java-1a1113?style=for-the-badge&logo=java&logoColor=f43f5e" alt="Java"/>
+      <img src="https://img.shields.io/badge/Java-161229?style=for-the-badge&logo=java&logoColor=8b5cf6" alt="Java"/>
       <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
       <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
     </td>
@@ -58,7 +58,7 @@
       <img src="https://img.shields.io/badge/Angular-0F0F11?style=for-the-badge&logo=angular&logoColor=white" alt="Angular"/>
       <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-      <img src="https://img.shields.io/badge/CSS3-1a1113?style=for-the-badge&logo=css3&logoColor=f43f5e" alt="CSS3"/>
+      <img src="https://img.shields.io/badge/CSS3-161229?style=for-the-badge&logo=css3&logoColor=8b5cf6" alt="CSS3"/>
       <img src="https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Native"/>
       <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android"/>
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
@@ -90,7 +90,7 @@
       <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render"/>
       <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
       <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify"/>
-      <img src="https://img.shields.io/badge/Canva-1a1113?style=for-the-badge&logo=canva&logoColor=f43f5e" alt="Canva"/>
+      <img src="https://img.shields.io/badge/Canva-161229?style=for-the-badge&logo=canva&logoColor=8b5cf6" alt="Canva"/>
       <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
     </td>
   </tr>
@@ -110,32 +110,32 @@
       <h3 align="center">💰 FinTrack</h3>
       <p align="center">
         <a href="https://fintrack-k10c.onrender.com/" target="_blank">
-          <img src="https://img.shields.io/badge/Live%20Demo-f43f5e?style=for-the-badge&logo=render&logoColor=fff1f2" alt="FinTrack Live Demo" />
+          <img src="https://img.shields.io/badge/Live%20Demo-8b5cf6?style=for-the-badge&logo=render&logoColor=f5f3ff" alt="FinTrack Live Demo" />
         </a>
       </p>
       <p align="center">
         A personal finance management application designed to help users track income, monitor expenses, and manage their finances more effectively.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Personal%20Finance-1a1113?style=flat-square&logoColor=f43f5e" />
-        <img src="https://img.shields.io/badge/Expense%20Tracking-1a1113?style=flat-square" />
-        <img src="https://img.shields.io/badge/Financial%20Insights-1a1113?style=flat-square" />
+        <img src="https://img.shields.io/badge/Personal%20Finance-161229?style=flat-square&logoColor=8b5cf6" />
+        <img src="https://img.shields.io/badge/Expense%20Tracking-161229?style=flat-square" />
+        <img src="https://img.shields.io/badge/Financial%20Insights-161229?style=flat-square" />
       </p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">🌱 PunarNova</h3>
       <p align="center">
         <a href="https://punarnova.onrender.com/" target="_blank">
-          <img src="https://img.shields.io/badge/Live%20Demo-f43f5e?style=for-the-badge&logo=render&logoColor=fff1f2" alt="PunarNova Live Demo" />
+          <img src="https://img.shields.io/badge/Live%20Demo-8b5cf6?style=for-the-badge&logo=render&logoColor=f5f3ff" alt="PunarNova Live Demo" />
         </a>
       </p>
       <p align="center">
         An AI-powered student marketplace promoting the reuse and exchange of educational resources to save money and reduce waste.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/AI--Powered-1a1113?style=flat-square" />
-        <img src="https://img.shields.io/badge/Student--Marketplace-1a1113?style=flat-square" />
-        <img src="https://img.shields.io/badge/Reuse%20%26%20Recycle-1a1113?style=flat-square" />
+        <img src="https://img.shields.io/badge/AI--Powered-161229?style=flat-square" />
+        <img src="https://img.shields.io/badge/Student--Marketplace-161229?style=flat-square" />
+        <img src="https://img.shields.io/badge/Reuse%20%26%20Recycle-161229?style=flat-square" />
       </p>
     </td>
   </tr>
@@ -144,16 +144,16 @@
       <h3 align="center">⚙️ Workzy</h3>
       <p align="center">
         <a href="https://smart-service-finder-g36f.vercel.app/" target="_blank">
-          <img src="https://img.shields.io/badge/Live%20Demo-f43f5e?style=for-the-badge&logo=vercel&logoColor=fff1f2" alt="Workzy Live Demo" />
+          <img src="https://img.shields.io/badge/Live%20Demo-8b5cf6?style=for-the-badge&logo=vercel&logoColor=f5f3ff" alt="Workzy Live Demo" />
         </a>
       </p>
       <p align="center">
         A smart service-finding platform designed to help users discover and connect with suitable service providers easily and efficiently.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Service%20Finder-1a1113?style=flat-square" />
-        <img src="https://img.shields.io/badge/Smart%20Platform-1a1113?style=flat-square" />
-        <img src="https://img.shields.io/badge/Web%20Development-1a1113?style=flat-square" />
+        <img src="https://img.shields.io/badge/Service%20Finder-161229?style=flat-square" />
+        <img src="https://img.shields.io/badge/Smart%20Platform-161229?style=flat-square" />
+        <img src="https://img.shields.io/badge/Web%20Development-161229?style=flat-square" />
       </p>
     </td>
     <td width="50%" valign="center">
@@ -163,7 +163,7 @@
       </p>
       <p align="center">
         <a href="https://vamsi-reddy-portfolio.vercel.app/#home" target="_blank">
-          <img src="https://img.shields.io/badge/Visit%20Full%20Portfolio-1a1113?style=for-the-badge&logo=vercel&logoColor=f43f5e" alt="Visit Portfolio" />
+          <img src="https://img.shields.io/badge/Visit%20Full%20Portfolio-161229?style=for-the-badge&logo=vercel&logoColor=8b5cf6" alt="Visit Portfolio" />
         </a>
       </p>
     </td>
@@ -176,21 +176,21 @@
 
 <div align="center">
   <p>
-    <img src="https://github-profile-trophy-mu.vercel.app/?username=vamsireddy-art&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
+    <img src="https://github-profile-trophy-mu.vercel.app/?username=vamsireddy-art&theme=dracula&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
   </p>
 
   <p>
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=vamsireddy-art&show_icons=true&bg_color=0d090a&title_color=f43f5e&icon_color=f43f5e&text_color=fff1f2&hide_border=true" alt="GitHub Stats" height="175" />
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=vamsireddy-art&layout=compact&bg_color=0d090a&title_color=f43f5e&text_color=fff1f2&hide_border=true" alt="Top Languages" height="175" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=vamsireddy-art&show_icons=true&bg_color=0b0914&title_color=8b5cf6&icon_color=8b5cf6&text_color=f5f3ff&hide_border=true" alt="GitHub Stats" height="175" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=vamsireddy-art&layout=compact&bg_color=0b0914&title_color=8b5cf6&text_color=f5f3ff&hide_border=true" alt="Top Languages" height="175" />
   </p>
 
   <p>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=vamsireddy-art&background=0d090a&border=0d090a&stroke=1a1113&ring=f43f5e&fire=fb7185&currStreakNum=fff1f2&sideNums=fff1f2&currStreakLabel=f43f5e&sideLabels=a1a1aa&dates=a1a1aa" alt="GitHub Streak" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=vamsireddy-art&background=0b0914&border=0b0914&stroke=161229&ring=8b5cf6&fire=d946ef&currStreakNum=f5f3ff&sideNums=f5f3ff&currStreakLabel=8b5cf6&sideLabels=a1a1aa&dates=a1a1aa" alt="GitHub Streak" />
   </p>
 
   <p>
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=vamsireddy-art&bg_color=0d090a&color=f43f5e&line=fb7185&point=fff1f2&area=true&hide_border=true" alt="Activity Graph" width="95%" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=vamsireddy-art&bg_color=0b0914&color=8b5cf6&line=d946ef&point=f5f3ff&area=true&hide_border=true" alt="Activity Graph" width="95%" />
   </p>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f43f5e,100:0d090a&height=120&section=footer&text=Thanks%20for%20visiting!%20%E2%AD%90&fontSize=30&fontColor=fff1f2&animation=fadeIn" width="100%" alt="Footer Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:0b0914&height=120&section=footer&text=Thanks%20for%20visiting!%20%E2%AD%90&fontSize=30&fontColor=f5f3ff&animation=fadeIn" width="100%" alt="Footer Banner" />
